@@ -2,6 +2,10 @@
 <h1>Multi-Asset Portfolio Optimisation &amp; Quantitative Strategy</h1><p class='meta'>Team coursework project · Python</p>
 <h2>Background &amp; objective</h2><p>Construct and evaluate diversified portfolios across nine asset-class indices, comparing allocation strategies on risk-adjusted performance.</p>
 <h2>Data &amp; tools</h2><p>Historical index return series (course-provided); Python (pandas, NumPy) in Jupyter.</p>
-<h2>Method</h2><p>Return/risk estimation, covariance modelling, mean–variance (efficient-frontier) optimisation and strategy comparison.</p>
+<h2>Method</h2><p>Monthly simple returns, Jan 2006–Aug 2026 (T=248) — the highest frequency at which every index carries new information; stale hedge-fund pricing and non-synchronous trading badly distort daily correlations. Annualised mean/covariance estimation, 60-point efficient frontier with 0–40% weight limits, strategic allocations at fixed growth exposure, rolling 120-month out-of-sample evaluation.</p>
+<h2>Results</h2><ul>
+<li>Global minimum-variance portfolio: 4.07% expected return, 1.62% volatility (40% cash, 21.5% global bonds, 19.8% hedge funds, 18.7% AU bonds).</li>
+<li>Highest feasible return 9.57% at 12.94% volatility; target-return portfolios from 5% (2.88% vol) to 9% (10.60% vol).</li>
+<li>Expected returns are the fragile input: rank correlation of asset returns across sample halves is only 0.18, and maximum-Sharpe weights turn over ~97% between halves, while minimum-variance weights barely move.</li></ul>
 <h2>My contribution</h2><p>Responsible for Q1 and Q5 of the analysis and the corresponding presentation sections; other sections were completed by teammates and are not claimed here.</p>
-<h2>Limitations</h2><p>Coursework setting: historical optimisation is sensitive to estimation error and does not include transaction costs or live-market constraints. Detailed results will be published once the full report is cleared for public release (course/team material).</p></body></html>
+<h2>Limitations</h2><p>Coursework setting: historical optimisation is sensitive to estimation error and does not include transaction costs or live-market constraints. Summary results only; underlying index data are licensed (Bloomberg) and are not redistributed.</p></body></html>
